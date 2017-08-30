@@ -41,8 +41,3 @@ Containerization tools (e.g. Dockers, Kubernetes)
 Strong analytical problem solving ability
 Advanced level of English, French would be appreciated
 
-
-
-Overview
-
-Country:France Location:Toulouse Division:Airbus (Corporate Functions), Airbus (Commercial Aircraft), Airbus Defence and Space Employees:approx. 20,000 Open positions394View in Job Market 
